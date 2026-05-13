@@ -3,10 +3,12 @@ public class Main { // commit 1
         long totalCount = 10; // commit 1, commit 3, commit 7
 		String ui = "theme=dark; menu=top"; // commit 2, commit 4
 		String mode = "mode=training"; // commit 5
+		String role = "role=student"; // commit 8
 		System.out.println(totalCount); // commit 2, commit 7
 		System.out.println(ui); // commit 2
 		System.out.println(mode); // commit 5
 		printSeparator(); // commit 6
+		System.out.println(role); // commit 8
     } // commit 1
 	
 	    private static void printSeparator() { // commit 6
