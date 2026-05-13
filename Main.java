@@ -1,7 +1,7 @@
 public class Main { // commit 1
     public static void main(String[] args) { // commit 1
         long totalCount = 10; // commit 1, commit 3, commit 7
-		String ui = "theme=dark; menu=top"; // commit 2, commit 4
+		String ui = "theme=dark; menu=left"; // commit 2, commit 4, commit 9
 		String mode = "mode=training"; // commit 5
 		String role = "role=student"; // commit 8
 		System.out.println(totalCount); // commit 2, commit 7
