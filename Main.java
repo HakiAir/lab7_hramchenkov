@@ -6,5 +6,10 @@ public class Main { // commit 1
 		System.out.println(count); // commit 2
 		System.out.println(ui); // commit 2
 		System.out.println(mode); // commit 5
+		printSeparator(); // commit 6
     } // commit 1
+	
+	    private static void printSeparator() { // commit 6
+        System.out.println("---"); // commit 6
+    }
 } // commit 1
